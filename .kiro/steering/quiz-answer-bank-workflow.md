@@ -36,6 +36,9 @@ Existing answer banks in this repo:
   Two traps noted in Unit 2: Q2 and Q3
   keys differed from the posted online key and the standard textbook answer.)
 
+- **BUS 2201-01:** `Term_03/BUS 2201-01 Principles of Marketing - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
+  (Unit 1 quiz logged, 5/5 confirmed.)
+
 ## Answering process — sourcing order for every new question
 
 1. **That course's own `uopeople-verified-quiz-answers.md` file**, if one already exists —
