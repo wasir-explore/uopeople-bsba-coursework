@@ -69,3 +69,55 @@ Course text: OpenStax *Principles of Marketing* (Unit 1 = Ch. 1, Unit 2 = Ch. 2)
 
 **Answer: Profitability** — CONFIRMED CORRECT
 (Marketing mix = Product, Price, Place, Promotion.)
+
+---
+
+## Unit 2 — Quiz (5/5 confirmed correct)
+
+**1. How is relative market share calculated?**
+- By dividing the company's market share by its competitors' market share
+- By subtracting the company's market share from its competitors'
+- By dividing the company's market share by its sales revenue
+- By dividing the company's market share by the total market share
+
+**Answer: By dividing the company's market share by its competitors' market share** — CONFIRMED CORRECT
+
+---
+
+**2. Why is customer retention rate important?**
+- It indicates the number of new customers acquired
+- It measures the efficiency of customer acquisition
+- It calculates the total revenue generated
+- It reflects the percentage of customers who have purchased in the past
+
+**Answer: It reflects the percentage of customers who have purchased in the past** — CONFIRMED CORRECT
+
+---
+
+**3. Which of the following is not a benefit of ethical marketing?**
+- Improved credibility
+- Increased competition
+- Customer loyalty
+- Brand enhancement
+
+**Answer: Increased competition** — CONFIRMED CORRECT
+
+---
+
+**4. In the context of corporate-level strategy, what are multiple businesses, divisions, or operating units sometimes called?**
+- Market segments
+- Strategic business units (SBUs)
+- Task forces
+- Management teams
+
+**Answer: Strategic business units (SBUs)** — CONFIRMED CORRECT
+
+---
+
+**5. Which product category in the BCG matrix is described as generating significant revenue to fund other strategic initiatives?**
+- Question marks
+- Dogs
+- Stars
+- Cash cows
+
+**Answer: Cash cows** — CONFIRMED CORRECT
