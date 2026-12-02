@@ -233,3 +233,163 @@ Q4 here is the same question as the IMF activities item seen in a posted Unit 2 
 **Answer: States are expected to either prosecute offenders within their territory or extradite suspects to the state with primary jurisdiction for prosecution** — CONFIRMED CORRECT
 
 ---
+
+## Mixed review quiz (covers Units 1–3 content) (15/15 confirmed correct)
+
+Unit label unknown: user sent this as a 15-question set after the Unit 3 quiz. Items draw on
+globalization/environment (Q1, Q2, Q6, Q9), trade history (Q7, Q10, Q11, Q15), and human
+rights (Q3, Q4, Q5, Q8, Q12, Q13, Q14).
+
+**1. Which environmental issue is NOT posing significant risks to our world?**
+- Climate change and carbon emissions
+- Loss of biodiversity and overfishing
+- New green technologies
+- Overheated planet
+
+**Answer: New green technologies** — CONFIRMED CORRECT
+
+---
+
+**2. In a globalized world, having a competitive edge is key to dominating an industry; and to stay competitive, this oftentimes means business owners outsource _________ from different countries.**
+- goods.
+- labor.
+- their HR department only
+- their logistics department only
+
+**Answer: labor.** — CONFIRMED CORRECT
+
+---
+
+**3. According to Article 1 of the Universal Declaration of Human Rights, what is the fundamental premise upon which all human rights are based?**
+- The inherent dignity and equality of all human beings
+- The right to equal protection under the law
+- The right to participate in political processes
+- The right to freedom of speech and expression
+
+**Answer: The inherent dignity and equality of all human beings** — CONFIRMED CORRECT
+
+---
+
+**4. Which of the following statements best summarizes the stance of the Convention Against Torture on the use of torture?**
+- Torture is permissible if it does not result in significant physical harm or prolonged psychological suffering
+- Torture is strictly prohibited, and no exceptional circumstances whatsoever can justify its use
+- Torture is permissible under certain exceptional circumstances, such as a state of war or public emergency
+- Torture is allowed if it is used as a lawful sanction by the state
+
+**Answer: Torture is strictly prohibited, and no exceptional circumstances whatsoever can justify its use** — CONFIRMED CORRECT
+
+---
+
+**5. What is one key mechanism contributing to the denial of fundamental rights to religious or belief identities in numerous states?**
+- Official government refusal to recognize religious or belief identities
+- Lack of international support for religious minorities
+- Lack of education about religious diversity at primary schools
+- Excessive societal intervention in religious affairs
+
+**Answer: Official government refusal to recognize religious or belief identities** — CONFIRMED CORRECT
+
+---
+
+**6. What is the main source of tension regarding setting global standards?**
+- Disconnection between global and local aspirations.
+- Decentralization of decision-making.
+- Government intervention in markets.
+- Preservation of cultural norms.
+
+**Answer: Disconnection between global and local aspirations.** — CONFIRMED CORRECT
+(Was the least certain pick before grading; no course source found, now confirmed by the user's result.)
+
+---
+
+**7. Which statement illustrates the alteration in trade policies among developing countries?**
+- The success of Asian newly-industrializing countries played no role in influencing the shift away from import substitution
+- Bilateral and regional trade agreements were the primary mechanism for trade liberalization among developing countries
+- Developing countries exclusively pursued import substitution policies for economic development
+- The debt crisis of the early 1980s had no impact on the reconsideration of inward-looking policies
+
+**Answer: Bilateral and regional trade agreements were the primary mechanism for trade liberalization among developing countries** — CONFIRMED CORRECT
+
+Note: this is the same topic as the second Unit 2 quiz Q2 (debt crisis was the answer there, as a
+cause). Here the debt-crisis option is worded "had no impact", so it is false.
+
+---
+
+**8. Which principle, as defined in the Convention against Torture, prohibits the transfer of individuals to countries where they may face torture?**
+- Principle of Sovereignty
+- Principle of Jurisdiction
+- Principle of Extradition
+- Principle of Non-Refoulement
+
+**Answer: Principle of Non-Refoulement** — CONFIRMED CORRECT
+
+---
+
+**9. Which of the following statements is a main argument about the role of politicians in addressing globalization?**
+- Politicians should ignore currency manipulation by trading partners.
+- Politicians should prioritize multinational corporations over workers' rights.
+- Political inaction exacerbates trade deficits and job losses.
+- Currency manipulation benefits all trading partners equally.
+
+**Answer: Political inaction exacerbates trade deficits and job losses.** — CONFIRMED CORRECT
+
+---
+
+**10. What factor(s) contributed to the decline of Japan's share in world exports in the 1990s?**
+- The creation of North American Free Trade Agreement (NAFTA)
+- The creation of Mercosur
+- The European integration process
+- The competitive pressure from the NIEs and China
+
+**Answer: The competitive pressure from the NIEs and China** — CONFIRMED CORRECT
+
+---
+
+**11. What was a common feature of the economic policies adopted by many developing countries after gaining independence?**
+- Embrace centrally planned economies with minimal government intervention.
+- Encouragement of foreign direct investment to boost industrialization.
+- Adoption of stronger policies promoting free trade.
+- Implementation of import-substituting policies with high tariffs and non-tariff barriers.
+
+**Answer: Implementation of import-substituting policies with high tariffs and non-tariff barriers.** — CONFIRMED CORRECT
+
+---
+
+**12. Which of the following best defines humanitarian intervention?**
+- The use of force across state borders by a state or group of states aimed at preventing or ending widespread and grave violations of fundamental human rights without the permission of the state within whose territory force is applied
+- The imposition of economic sanctions by the United Nations Security Council to pressure a state into compliance with international human rights standards.
+- The military invasion of a sovereign state by a coalition of nations to assert dominance
+- The negotiation and mediation between conflicting parties within a sovereign state to prevent human rights violations
+
+**Answer: The use of force across state borders by a state or group of states aimed at preventing or ending widespread and grave violations of fundamental human rights without the permission of the state within whose territory force is applied** — CONFIRMED CORRECT
+
+---
+
+**13. In Article 22 of the Universal Declaration of Human Rights, what does the provision emphasize regarding the realization of economic, social, and cultural rights?**
+- That economic rights are more important than social and cultural rights
+- That these rights are not essential for the development of human personality
+- That these rights are only achievable through individual effort
+- That international cooperation is necessary alongside national efforts
+
+**Answer: That international cooperation is necessary alongside national efforts** — CONFIRMED CORRECT
+
+---
+
+**14. Which of the following best describes the dual nature of Rights?**
+- Rights are solely personal entitlements
+- Rights are privileges that do not entail any obligations
+- Rights encompass both freedoms and duties, with individuals having an obligation to respect the rights of others
+- Rights are legally enforceable aspirations that every society must strive to achieve
+
+**Answer: Rights encompass both freedoms and duties, with individuals having an obligation to respect the rights of others** — CONFIRMED CORRECT
+
+---
+
+**15. Which of the following was NOT one of the Millennium Development Goals?**
+- Reduce child mortality
+- Combat climate change
+- Eradicate extreme poverty and hunger
+- Promote gender equality and empower women
+
+**Answer: Combat climate change** — CONFIRMED CORRECT
+
+---
