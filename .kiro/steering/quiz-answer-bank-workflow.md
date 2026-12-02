@@ -37,7 +37,7 @@ Existing answer banks in this repo:
   keys differed from the posted online key and the standard textbook answer.)
 
 - **BUS 2201-01:** `Term_03/BUS 2201-01 Principles of Marketing - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
-  (Units 1–2 quizzes logged, 5/5 confirmed each.)
+  (Units 1–2 quizzes logged, 5/5 confirmed each; third 15-question mixed review logged, 13/15.)
 
 ## Answering process — sourcing order for every new question
 
@@ -107,3 +107,25 @@ quiz key diverges from the standard/generic answer (see the Unit 1 Q6 functional
 trap as the concrete precedent, noted in the ENGL 1102-01 answer bank in the other UoPeople
 repo). The point is to spend verification effort where divergence risk is real, not to verify
 every question to the same depth regardless of how clear-cut it is.
+
+
+## BUS 2201 (Principles of Marketing) — course-specific learnings
+
+- **The course text is OpenStax *Principles of Marketing*, and the quiz questions are largely its
+  Knowledge Check questions.** The repo's `Readings/` HTML files are only summaries that point to the
+  chapters, so read the real text online (`openstax.org/books/principles-marketing/pages/<section-slug>`,
+  e.g. `1-1-marketing-and-the-marketing-process`, `2-1-developing-a-strategic-plan`,
+  `3-3-the-consumer-purchasing-decision-process`, `4-3-major-influences-on-b2b-buyer-behavior`).
+  The official **answer keys** are at `openstax.org/books/principles-marketing/pages/chapter-<N>`
+  (N = chapter number). Check the answer key first for any question that looks like a Knowledge Check.
+- **Option order is shuffled** between the textbook and the quiz, so match answers by wording, never by letter.
+- **Some quiz questions are not in the textbook** (they come from a separate bank). For those, the
+  textbook can only narrow things down. Known traps where the sourced/reasoned answer was wrong:
+  - *Post-purchase stage, "what typically happens"* (options: Evaluation of Alternatives / Returns and
+    refunds / Feedback gathering / Loyalty development): key = **Loyalty development**, not Feedback gathering.
+  - *Factor that influences B2B buyer behavior* (Brand loyalty / Organizational policies / Personal
+    preferences / Cultural background): key = **Personal preferences** (an "individual factor" in OpenStax 4.3).
+  - *NOT an element of the marketing environment* (Economic / Technological / Competitive / Internal):
+    key = **Internal factors**, even though OpenStax 1.3 includes internal factors in the environment.
+- **When an answer cannot be sourced from the text, say so and give a confidence level** rather than
+  presenting it as certain. Two of the three traps above were flagged low/medium confidence in advance.

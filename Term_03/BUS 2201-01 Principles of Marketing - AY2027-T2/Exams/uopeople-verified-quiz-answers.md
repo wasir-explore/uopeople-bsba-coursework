@@ -121,3 +121,166 @@ Course text: OpenStax *Principles of Marketing* (Unit 1 = Ch. 1, Unit 2 = Ch. 2)
 - Cash cows
 
 **Answer: Cash cows** — CONFIRMED CORRECT
+
+---
+
+## Third quiz — 15-question mixed review (13/15 confirmed; Ch. 1–4 content)
+
+Unit label was not stated when this was logged. Questions cover OpenStax Ch. 1–4 (BCG matrix,
+SMART, mission statement, consumer decision process, B2B buying, marketing environment).
+
+**1. According to the BCG matrix, what are products with high market share in a high-growth market called?**
+- Stars
+- Question marks
+- Dogs
+- Cash cows
+
+**Answer: Stars** — CONFIRMED CORRECT
+
+---
+
+**2. Which stage of the consumer decision-making process is most relevant to a company seeking to encourage customer advocacy and positive word-of-mouth?**
+- Consumption stage: when consumers use the product
+- Pre-purchase stage: when consumers identify their needs
+- Post-purchase stage: when consumers evaluate their satisfaction
+- Purchase stage: when consumers make the buying decision
+
+**Answer: Post-purchase stage: when consumers evaluate their satisfaction** — CONFIRMED CORRECT
+
+---
+
+**3. Why is it important for businesses to address ethical dilemmas in marketing?**
+- Increase profits
+- Maintain trust
+- Decrease competition
+- Expand market share
+
+**Answer: Maintain trust** — CONFIRMED CORRECT
+
+---
+
+**4. Which of the following is NOT a core concept of marketing?**
+- Needs
+- Profit maximization
+- Wants
+- Exchange
+
+**Answer: Profit maximization** — CONFIRMED CORRECT
+
+---
+
+**5. What is the difference between metrics and KPIs?**
+- Metrics are used by doctors, while KPIs are used by marketers.
+- Metrics measure the performance of a process, while KPIs are directly tied to business objectives with specific targets and time frames.
+- Metrics are used for measuring customer satisfaction, while KPIs are used for measuring sales revenue.
+- Metrics measure real-time data, while KPIs measure historical data.
+
+**Answer: Metrics measure the performance of a process, while KPIs are directly tied to business objectives with specific targets and time frames.** — CONFIRMED CORRECT
+
+---
+
+**6. Hoffman Enterprises has a portfolio of businesses in a wide variety of unrelated industries. One of its SBUs has a high market share in a low-growth industry. How would this SBU be characterized in terms of the BCG matrix?**
+- Cash cow
+- Dog
+- Star
+- Question mark
+
+**Answer: Cash cow** — CONFIRMED CORRECT
+
+---
+
+**7. According to the SMART criteria, what does the "S" stand for?**
+- Sustainable
+- Specific
+- Supportive
+- Strategic
+
+**Answer: Specific** — CONFIRMED CORRECT
+
+---
+
+**8. What term is used to describe the total group of product lines, services, and business units that a company possesses?**
+- Market spectrum
+- Strategic cluster
+- Business portfolio
+- Product mix
+
+**Answer: Business portfolio** — CONFIRMED CORRECT
+
+---
+
+**9. What is the purpose of a mission statement in an organization?**
+- To set financial goals
+- To describe the products and services offered
+- To identify market trends
+- To explain why the company exists
+
+**Answer: To explain why the company exists** — CONFIRMED CORRECT
+
+---
+
+**10. What typically happens during the post-purchase stage of the consumer decision-making process?**
+- Evaluation of Alternatives
+- Returns and refunds
+- Feedback gathering
+- Loyalty development
+
+**Answer: Loyalty development** — CONFIRMED CORRECT
+**Previously reasoned "Feedback gathering" — CONFIRMED WRONG.** Trap: OpenStax 3.3 only describes
+post-purchase as satisfaction/dissatisfaction, so none of these options is quoted in the text. The quiz key
+treats the stage as leading to loyalty, consistent with Q2 (post-purchase = advocacy and word-of-mouth).
+
+---
+
+**11. What role does family play in influencing consumer decisions?**
+- Influences preferences
+- Dictates purchase timing
+- Sets societal standards
+- Provides financial aid
+
+**Answer: Influences preferences** — CONFIRMED CORRECT
+
+---
+
+**12. At which step in the marketing process would the lifetime values of a company's customers be considered?**
+- Growing profitable customer relations
+- Developing a customer-driven marketing strategy
+- Capturing value from customers
+- Delivering high customer value
+
+**Answer: Capturing value from customers** — CONFIRMED CORRECT
+
+---
+
+**13. What is a factor that influences buyer behavior in B2B marketing?**
+- Brand loyalty
+- Organizational policies
+- Personal preferences
+- Cultural background
+
+**Answer: Personal preferences** — CONFIRMED CORRECT
+**Previously reasoned "Organizational policies" — CONFIRMED WRONG.** Trap: OpenStax 4.3 lists "individual
+factors" (age, education, job position, personality, *personal preferences*) as a B2B influence. "Organizational
+policies" is not named in the text, so don't pick it just because it sounds B2B.
+
+---
+
+**14. Which of the following is NOT an element of the marketing environment?**
+- Economic factors
+- Technological factors
+- Competitive factors
+- Internal factors
+
+**Answer: Internal factors** — CONFIRMED CORRECT
+(Trap: OpenStax 1.3 itself includes internal factors in the marketing environment, but the quiz key treats
+the three external forces as the "elements" and internal factors as the odd one out.)
+
+---
+
+**15. How does advertising affect consumer decisions?**
+- Creates awareness
+- Enhances brand image
+- Provides discounts
+- 1 & 2
+
+**Answer: 1 & 2** — CONFIRMED CORRECT
