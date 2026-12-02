@@ -124,9 +124,9 @@ Course text: OpenStax *Principles of Marketing* (Unit 1 = Ch. 1, Unit 2 = Ch. 2)
 
 ---
 
-## Third quiz — 15-question mixed review (13/15 confirmed; Ch. 1–4 content)
+## Unit 3 — Graded Quiz, 15 questions (13/15 confirmed; Ch. 1–4 content)
 
-Unit label was not stated when this was logged. Questions cover OpenStax Ch. 1–4 (BCG matrix,
+This was the Unit 3 graded quiz. Questions cover OpenStax Ch. 1–4 (BCG matrix,
 SMART, mission statement, consumer decision process, B2B buying, marketing environment).
 
 **1. According to the BCG matrix, what are products with high market share in a high-growth market called?**
