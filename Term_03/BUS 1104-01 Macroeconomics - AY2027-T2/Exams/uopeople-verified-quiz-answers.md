@@ -311,3 +311,57 @@ All five were repeats from earlier Unit 2 quizzes. Answers matched by wording, n
 - The point where inflation is zero
 
 **Answer: The point where demand equals supply** — CONFIRMED CORRECT
+
+---
+
+## Unit 4 — Quiz (5/5 confirmed correct)
+
+**1. According to Neoclassical economics, how do changes in government regulations affect market forces?**
+- They are essential for short-term stability
+- They have no impact on market forces
+- They distort market outcomes
+- They lead to long-term economic growth
+
+**Answer: They distort market outcomes** — CONFIRMED CORRECT
+
+---
+
+**2. According to Neoclassical economists, what is a drawback of using expansionary fiscal policies to reduce unemployment?**
+- It leads to hyperinflation
+- It causes long-term damage to potential GDP
+- It improves market efficiency
+- It has no impact on unemployment
+
+**Answer: It causes long-term damage to potential GDP** — CONFIRMED CORRECT
+
+> Note: "It leads to hyperinflation" is the tempting wrong option; the key is the potential GDP one.
+
+---
+
+**3. According to the Phillips Curve, what happens to unemployment when policymakers pursue lower inflation in the short run?**
+- Unemployment decreases
+- No impact on unemployment
+- Unemployment increases
+- Unemployment stabilizes
+
+**Answer: Unemployment increases** — CONFIRMED CORRECT
+
+---
+
+**4. According to Keynesian economics, what impact does increased consumer spending have on the economy?**
+- Aggregate demand decreases
+- Interest rates increase
+- Unemployment decreases
+- Inflation decreases
+
+**Answer: Unemployment decreases** — CONFIRMED CORRECT
+
+---
+
+**5. According to Neoclassical economics, what role does technological advancement play in achieving long-term economic growth?**
+- It is the primary driver of economic growth
+- It depends on government interventions
+- It leads to short-term fluctuations in the economy
+- It has no impact on economic growth
+
+**Answer: It is the primary driver of economic growth** — CONFIRMED CORRECT
