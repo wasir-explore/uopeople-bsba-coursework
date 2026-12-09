@@ -365,3 +365,153 @@ All five were repeats from earlier Unit 2 quizzes. Answers matched by wording, n
 - It has no impact on economic growth
 
 **Answer: It is the primary driver of economic growth** — CONFIRMED CORRECT
+
+---
+
+## Unit 4 — Quiz 2 (15/15 confirmed correct)
+
+**1. In a neoclassical framework, what is the role of prices and wages during economic downturns?**
+- They have no impact on economic fluctuations.
+- They remain constant.
+- They become sticky, causing prolonged downturns.
+- They rapidly adjust to market conditions.
+
+**Answer: They rapidly adjust to market conditions.** — CONFIRMED CORRECT
+
+---
+
+**2. In the Keynesian view, what happens to aggregate demand when consumer confidence experiences a sudden decline?**
+- Aggregate demand becomes more stable
+- Aggregate demand increases
+- No impact on aggregate demand
+- Aggregate demand decreases
+
+**Answer: Aggregate demand decreases** — CONFIRMED CORRECT
+
+---
+
+**3. In a Keynesian perspective, if the economy is experiencing a recessionary gap, what fiscal policy action would be recommended to stimulate aggregate demand?**
+- Increase interest rates
+- Decrease taxes
+- Increase government spending
+- Implement austerity measures
+
+**Answer: Increase government spending** — CONFIRMED CORRECT
+
+> Note: "Decrease taxes" is also a valid Keynesian action in theory, but the key is "Increase government spending".
+
+---
+
+**4. How does a financial crisis in a country impact the Aggregate Demand Curve?**
+- Shifts the aggregate demand rightwards
+- Causes unstable demand
+- Shifts the aggregate demand leftwards
+- Has no impact on Aggregate Demand
+
+**Answer: Shifts the aggregate demand leftwards** — CONFIRMED CORRECT
+
+---
+
+**5. In a scenario where the Phillips Curve trade-off is unstable, what does this signify for policymakers, as per Neoclassical economics?**
+- Frequent changes in inflation rates
+- A constant rate of inflation
+- Stable relationship between inflation and unemployment
+- No trade-off between inflation and unemployment
+
+**Answer: No trade-off between inflation and unemployment** — CONFIRMED CORRECT
+
+---
+
+**6. In the context of economic convergence, what does "catch-up growth" imply?**
+- Advanced economies are slowing down to match the growth rates of developing economies.
+- Developing economies are experiencing slower growth than advanced economies.
+- Stagnation in both developed and developing economies. Economic decline in all regions.
+- Developing economies are accelerating their growth to reach the levels of advanced economies.
+
+**Answer: Developing economies are accelerating their growth to reach the levels of advanced economies.** — CONFIRMED CORRECT
+
+---
+
+**7. In a Neoclassical framework, if there is an increase in government spending during full employment, the likely outcome is a decrease in inflation and employment. TRUE or FALSE?**
+
+**Answer: FALSE** — CONFIRMED CORRECT
+
+---
+
+**8. In a Neoclassical framework, how do changes in interest rates affect investment and, consequently, economic growth?**
+- Lower interest rates lead to increased investment
+- Higher interest rates boost investment
+- Interest rates have no impact on investment
+- Interest rates only affect short-term fluctuations
+
+**Answer: Lower interest rates lead to increased investment** — CONFIRMED CORRECT
+
+---
+
+**9. What challenges could emerge in a situation of declining labor force participation?**
+- Labor shortages
+- Improved workforce planning
+- Enhanced economic competitiveness
+- Increase in job opportunities
+
+**Answer: Labor shortages** — CONFIRMED CORRECT
+
+---
+
+**10. In GDP calculation, which approach measures output by summing incomes?**
+- Expenditure approach
+- Income approach
+- Production approach
+- Value-added approach
+
+**Answer: Income approach** — CONFIRMED CORRECT
+
+---
+
+**11. According to Keynesian economics, what is the expected impact on overall economic activity of a significant rise in business investment driven by optimistic expectations?**
+- Economic activity becomes more stable
+- No impact on economic activity
+- Economic activity decreases
+- Economic activity increases
+
+**Answer: Economic activity increases** — CONFIRMED CORRECT
+
+---
+
+**12. In the Keynesian model, if there is a persistent recession, what is the suggested government intervention to address unemployment?**
+- Implement tax cuts
+- Increase interest rates
+- Reduce government spending
+- Maintain a balanced budget
+
+**Answer: Implement tax cuts** — CONFIRMED CORRECT
+
+---
+
+**13. How do Neoclassical economists explain the trade-off between inflation and unemployment in the long run?**
+- There is no trade-off
+- A positive trade-off
+- A negative trade-off
+- A constant trade-off
+
+**Answer: There is no trade-off** — CONFIRMED CORRECT
+
+---
+
+**14. Which of the following can shift Aggregate Demand (AD)?**
+- Productivity growth
+- Changes in input prices
+- Consumer and business confidence
+- Natural disasters
+
+**Answer: Consumer and business confidence** — CONFIRMED CORRECT
+
+---
+
+**15. What does GDP per capita measure?**
+- Inflation rate
+- Total economic activity
+- Government spending
+- The average income per person
+
+**Answer: The average income per person** — CONFIRMED CORRECT
