@@ -393,3 +393,57 @@ cause). Here the debt-crisis option is worded "had no impact", so it is false.
 **Answer: Combat climate change** — CONFIRMED CORRECT
 
 ---
+
+
+---
+
+## Unit 4 — Quiz (5/5 confirmed correct; information technology / emerging technologies)
+
+**1. Which of the following is an example of emerging technologies?**
+- Computerized Algorithms
+- Robots
+- All the above
+- Artificial Intelligence
+
+**Answer: All the above** — CONFIRMED CORRECT
+
+---
+
+**2. How have developments in information technology impacted the American industrial landscape?**
+- They have created new industries and job opportunities while shrinking or eliminating others
+- They have had no significant impact on the industrial landscape
+- They have caused a decline in productivity across all sectors
+- They have primarily led to the creation of new manufacturing jobs
+
+**Answer: They have created new industries and job opportunities while shrinking or eliminating others** — CONFIRMED CORRECT
+
+---
+
+**3. Which factor contributed significantly to the success of Kenya's M-Pesa and similar digital financial services?**
+- A supportive policy environment and sound regulatory framework
+- Strict regulations preventing risky financial innovations
+- Tension between regulators and innovators
+- Lack of regulations stifling innovation
+
+**Answer: A supportive policy environment and sound regulatory framework** — CONFIRMED CORRECT
+
+---
+
+**4. Which is NOT a part of the ways information technology advancements have increased expansion in financial markets?**
+- Increasing trade barriers inside regional integration schemes.
+- Enhancing data storage and analysis within financial institutions.
+- Allowing international transactions to be conducted quickly and securely.
+- Providing market players of all sizes access to information regarding investment and borrowing opportunities, performance of companies and financial institutions, and economic trend
+
+**Answer: Increasing trade barriers inside regional integration schemes.** — CONFIRMED CORRECT
+
+---
+
+**5. Information technology advancements have increased expansion in financial markets by _______**
+- all of the above.
+- allowing international transactions to be conducted quickly and securely.
+- enhancing data storage and analysis within financial institutions.
+- providing market players of all sizes access to information regarding investment and borrowing opportunities, performance of companies and financial institutions, and economic trend
+
+**Answer: all of the above.** — CONFIRMED CORRECT
+(Consistent with Q4: the three non-barrier items are all valid, so "all of the above" is the key.)

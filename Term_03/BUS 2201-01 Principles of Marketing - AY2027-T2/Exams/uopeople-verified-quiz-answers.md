@@ -284,3 +284,57 @@ the three external forces as the "elements" and internal factors as the odd one 
 - 1 & 2
 
 **Answer: 1 & 2** — CONFIRMED CORRECT
+
+
+---
+
+## Unit 4 — Quiz (5/5 confirmed correct; segmentation / marketing ethics)
+
+**1. What segmentation technique involves dividing the market based on geographic regions?**
+- Demographic segmentation
+- Geographic segmentation
+- Psychographic segmentation
+- Behavioral segmentation
+
+**Answer: Geographic segmentation** — CONFIRMED CORRECT
+
+---
+
+**2. What factor allows marketers to measure and assess the characteristics of different market segments?**
+- Measurability
+- Substantiality
+- Accessibility
+- Identifiability
+
+**Answer: Measurability** — CONFIRMED CORRECT
+(Note: Q2 and Q5 share the same option set but have different keys. "Measure and assess" = Measurability; "differentiate between segments" = Identifiability.)
+
+---
+
+**3. What has been criticized for targeting adolescents with colorful packaging and flavors like mint and mango?**
+- Vaping
+- Energy drinks
+- Soft drinks
+- Fast food
+
+**Answer: Vaping** — CONFIRMED CORRECT
+
+---
+
+**4. Which ethical principle involves ensuring honesty and truthfulness in all marketing communications?**
+- Respect
+- Accountability
+- Transparency
+- Confidentiality
+
+**Answer: Transparency** — CONFIRMED CORRECT
+
+---
+
+**5. What factor enables marketers to differentiate between different segments and tailor marketing strategies accordingly?**
+- Substantiality
+- Accessibility
+- Measurability
+- Identifiability
+
+**Answer: Identifiability** — CONFIRMED CORRECT

@@ -32,12 +32,12 @@ Existing answer banks in this repo:
 - **BUS 1102-01:** `Term_02/BUS 1102-01 Basic Accounting - AY2027-T1/Exams/uopeople-verified-quiz-answers.md`
   (Unit 6 self-quiz logged, 5/5 confirmed.)
 - **POLS 1503-01:** `Term_03/POLS 1503-01 Globalization - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
-  (Units 1–3 quizzes logged, plus a second Unit 2 quiz and a 15-question mixed review quiz.
+  (Units 1–3 quizzes logged, plus a second Unit 2 quiz and a 15-question mixed review quiz; Unit 4 quiz logged, 5/5 confirmed.
   Two traps noted in Unit 2: Q2 and Q3
   keys differed from the posted online key and the standard textbook answer.)
 
 - **BUS 2201-01:** `Term_03/BUS 2201-01 Principles of Marketing - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
-  (Units 1–2 quizzes logged, 5/5 confirmed each; Unit 3 graded quiz (15 questions) logged, 13/15.)
+  (Units 1–2 quizzes logged, 5/5 confirmed each; Unit 3 graded quiz (15 questions) logged, 13/15; Unit 4 quiz logged, 5/5 confirmed.)
 
 ## Answering process — sourcing order for every new question
 
