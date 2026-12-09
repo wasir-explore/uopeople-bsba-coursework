@@ -113,3 +113,18 @@ rules" so it is handled in the first draft.
      distributional effects. Rule 6.
   4. More balanced developed-country comparison: demand-pull vs. cost-push and the policy
      response. Rule 7.
+
+### Unit 4 Assignment - Keynesian vs. neoclassical policy response, Germany 2008-09 (grade pending)
+
+- **Submitted:** Dec 9, 2026 (title-page date; portal due date Dec 10, 2026 minus one day).
+- **Case chosen:** Germany's response to the 2008-09 crisis. Keynesian phase: 2009 "Pact for
+  Employment and Stability", car scrappage bonus, Kurzarbeit (Volkswagen). Neoclassical phase:
+  2009 debt brake, June 2010 consolidation package, 2014 balanced-budget plan. Balance section
+  ends with the March 2025 debt-brake reform.
+- **Rules applied up front:** named firms and events with citations (Standing rules 1-2), short
+  run vs. long run in separate paragraphs (rule 5), household costs (rule 6), 928 words against
+  a 500-1,000 range (rule 3).
+- **Sources:** assigned readings Shapiro et al. (2023), Schettkat (2020), Chohan (2022), plus
+  official and central-bank sources. Every figure was checked against a source that was opened.
+- **When the grade arrives:** record the score, the praise, and any requested improvement here,
+  and fold repeatable lessons into the standing rules.
