@@ -128,3 +128,17 @@ rules" so it is handled in the first draft.
   official and central-bank sources. Every figure was checked against a source that was opened.
 - **When the grade arrives:** record the score, the praise, and any requested improvement here,
   and fold repeatable lessons into the standing rules.
+
+### Unit 6 Assignment - Government borrowing, Argentina 2001-02 (grade pending)
+
+- **Submitted:** title-page date Dec 23, 2026 (portal due date Dec 24, 2026 minus one day).
+- **Case chosen:** Argentina's debt crisis. Brazil was the first choice, but the Holland (2019)
+  paper on SciELO returned HTTP 403, so every Argentina source was read in full instead.
+- **Position:** against dollar-financed borrowing for recurring deficits; for borrowing only
+  when it funds productive capacity or exports, with a primary surplus above interest costs.
+- **Rules applied up front:** named firm and dated events with citations (Repsol-YPF 1999, Zero
+  Deficit Law July 2001, IMF installment withheld Dec 5, 2001), short run and long run in
+  separate sentences, household costs, 970 words against a 500-1,000 range.
+- **Sources:** Shapiro et al. (2023, Ch. 17-18), Moreno (2002), Dominguez & Tesar (2005, NBER
+  manuscript), two CRS reports, World Bank WDI.
+- **When the grade arrives:** record the score, the praise, and any requested improvement here.
