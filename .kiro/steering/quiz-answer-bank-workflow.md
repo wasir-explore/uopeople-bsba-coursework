@@ -37,7 +37,7 @@ Existing answer banks in this repo:
   keys differed from the posted online key and the standard textbook answer.)
 
 - **BUS 2201-01:** `Term_03/BUS 2201-01 Principles of Marketing - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
-  (Units 1–2 quizzes logged, 5/5 confirmed each; Unit 3 graded quiz (15 questions) logged, 13/15; Unit 4 quiz logged, 5/5 confirmed; Unit 5 self quizzes A (4/5), B (5/5), C (5/5) logged. Trap: "set of associations consumers hold" = Brand equity, not Brand image.)
+  (Units 1–2 quizzes logged, 5/5 confirmed each; Unit 3 graded quiz (15 questions) logged, 13/15; Unit 4 quiz logged, 5/5 confirmed; Unit 5 self quizzes A (4/5), B (5/5), C (5/5) and the 15-question Unit 5 quiz (14/15 on first answers) logged. Traps: "maximizing market share" = Growth, not Maturity. Trap: "set of associations consumers hold" = Brand equity, not Brand image.)
 
 ## Answering process — sourcing order for every new question
 

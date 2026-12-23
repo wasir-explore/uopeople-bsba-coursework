@@ -488,3 +488,160 @@ Every question here repeats one from Self Quiz A or B with the options reordered
 
 **Answer: Market penetration** — CONFIRMED CORRECT
 
+
+---
+
+## Unit 5 — Graded Quiz, 15 questions (14/15 on first-pass answers, all 15 keys confirmed; Ch. 9, 17, 18 content)
+
+Product life cycle, branding, new product development, channels, logistics, retailing. Several questions are not in the OpenStax text (separate bank). Q10 was the only miss.
+
+**1. The concept that refers to activities, benefits, or satisfactions offered for sale that are essentially intangible and do not result in the ownership of anything is known as __________.**
+- Service
+- Solution
+- Product
+- Experience
+
+**Answer: Service** — CONFIRMED CORRECT
+
+---
+
+**2. Which of the following is NOT a component of brand identity?**
+- Product price
+- Brand name
+- Brand colors
+- Brand logo
+
+**Answer: Product price** — CONFIRMED CORRECT
+
+---
+
+**3. What is an important consideration in channel choice, especially for products with intricate features or requiring demonstrations or explanations?**
+- Cost
+- Product Complexity
+- Control
+- Customer preferences
+
+**Answer: Product Complexity** — CONFIRMED CORRECT
+
+---
+
+**4. Which logistics activity encompasses managing the incoming flow of raw materials and components from vendors to production facilities or warehouses?**
+- None
+- Inbound logistics
+- Outbound logistics
+- Reverse logistics
+
+**Answer: Inbound logistics** — CONFIRMED CORRECT
+
+---
+
+**5. What stage of the product life cycle involves a decline in sales as consumer interest wanes, leading to the discontinuation of the product?**
+- Maturity
+- Decline
+- Introduction
+- Growth
+
+**Answer: Decline** — CONFIRMED CORRECT
+
+---
+
+**6. What term refers to the process of converting a product idea into a detailed concept that defines the product's features and benefits?**
+- Concept development
+- Idea generation
+- Product development
+- Market testing
+
+**Answer: Concept development** — CONFIRMED CORRECT
+
+---
+
+**7. In retail strategy decisions, what factor refers to the overall cost of running a retail business, including expenses such as rent, utilities, and labor?**
+- Customer preferences
+- Operating expenses
+- Control
+- Competition
+
+**Answer: Operating expenses** — CONFIRMED CORRECT
+
+---
+
+**8. Which factor influences distribution management by considering the availability and efficiency of shipping and delivery services?**
+- Transportation
+- Customer preferences
+- Control
+- Cost
+
+**Answer: Transportation** — CONFIRMED CORRECT
+
+---
+
+**9. In the context of marketing channels, what is a retailer?**
+- An intermediary
+- A business that buys products for resale
+- A wholesaler
+- A business that sells products directly to consumers
+
+**Answer: A business that sells products directly to consumers** — CONFIRMED CORRECT
+(Other options are also loosely true of retailers; the key takes the most specific definition.)
+
+---
+
+**10. During which stage of the product life cycle do companies typically focus on maximizing market share and extending the product's life cycle?**
+- Maturity
+- Growth
+- Decline
+- Introduction
+
+**Answer: Growth** — CONFIRMED CORRECT
+**Previously reasoned "Maturity" — CONFIRMED WRONG.** Trap: "maximizing market share" is the growth-stage objective (OpenStax 9.4), and the key applies it even though the wording also says "extending the life cycle." Pick Growth for any "maximize market share" wording; maturity = defend share.
+
+---
+
+**11. Which branding strategy involves giving each product within a company's portfolio its own distinct brand name and identity?**
+- Family branding
+- Individual branding
+- Co-branding
+- Private labelling
+
+**Answer: Individual branding** — CONFIRMED CORRECT
+
+---
+
+**12. Fair treatment and wages for workers at every stage of the supply chain is a matter of which ethical issue?**
+- Environmental sustainability
+- Product Safety
+- Fair labor practices
+- Bribery
+
+**Answer: Fair labor practices** — CONFIRMED CORRECT
+
+---
+
+**13. In new product development, what stage involves creating and testing prototypes to ensure the product meets design specifications?**
+- Idea generation
+- Market testing
+- Concept development
+- Product development
+
+**Answer: Product development** — CONFIRMED CORRECT
+
+---
+
+**14. What type of retailer typically offers a limited range of products but focuses on Comfort and easy access for customers?**
+- Department store
+- Specialty store
+- Discount store
+- Convenience store
+
+**Answer: Convenience store** — CONFIRMED CORRECT
+
+---
+
+**15. In the supply chain, what is the term for the network of facilities and retail centers that help move goods from suppliers to customers?**
+- Logistics network
+- Value chain
+- Distribution network
+- Supply chain
+
+**Answer: Distribution network** — CONFIRMED CORRECT
+(Close competitor was Logistics network; the key is Distribution network, the term OpenStax 17.2/17.4 uses.)
