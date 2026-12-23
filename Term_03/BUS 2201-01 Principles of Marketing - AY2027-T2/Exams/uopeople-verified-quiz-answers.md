@@ -338,3 +338,153 @@ the three external forces as the "elements" and internal factors as the odd one 
 - Identifiability
 
 **Answer: Identifiability** — CONFIRMED CORRECT
+
+
+---
+
+## Unit 5 — Self Quiz A (4/5 confirmed; product development / branding)
+
+**1. What is the first stage in the new product development process where ideas are created and evaluated to identify potential opportunities?**
+- Idea generation
+- Product development
+- Concept development
+- Market testing
+
+**Answer: Idea generation** — CONFIRMED CORRECT
+
+---
+
+**2. What is a tangible item that satisfies a consumer's wants or needs and can be offered to a market to satisfy those needs or wants?**
+- Product
+- Solution
+- Service
+- Experience
+
+**Answer: Product** — CONFIRMED CORRECT
+
+---
+
+**3. What is the final stage in the new product development process where the product is launched into the market and commercialized?**
+- Product development
+- Concept development
+- Idea generation
+- Market testing/Commercialization
+
+**Answer: Market testing/Commercialization** — CONFIRMED CORRECT
+
+---
+
+**4. Which marketing strategy is commonly used during the introduction stage to create awareness and stimulate demand for a new product?**
+- Market penetration
+- Product development
+- Product differentiation
+- Market development
+
+**Answer: Market penetration** — CONFIRMED CORRECT
+
+---
+
+**5. What term refers to the unique set of associations that consumers have with a brand?**
+- Brand equity
+- Brand extension
+- Brand image
+- Brand positioning
+
+**Answer: Brand equity** — CONFIRMED CORRECT (as the key)
+**Previously reasoned "Brand image" — CONFIRMED WRONG.** Trap: the quiz key treats "set of associations
+consumers hold" as brand equity, not brand image. Pick brand equity for any "associations/value of the brand" wording.
+
+
+---
+
+## Unit 5 — Self Quiz B (5/5 confirmed; life cycle / labeling / branding)
+
+**1. At which stage of the product life cycle do sales typically start to increase, and competitors may enter the market with similar products?**
+- Growth
+- Maturity
+- Introduction
+- Decline
+
+**Answer: Growth** — CONFIRMED CORRECT
+
+---
+
+**2. The term used to describe the sum of all the interactions a customer has with a supplier of goods or services, over the duration of their relationship with that supplier is known as __________.**
+- Product
+- Experience
+- Solution
+- Service
+
+**Answer: Experience** — CONFIRMED CORRECT
+
+---
+
+**3. What aspect of labelling ensures that the product complies with government regulations and industry standards?**
+- Nutrition facts
+- Brand name
+- Ingredient list
+- Expiration date
+
+**Answer: Nutrition facts** — CONFIRMED CORRECT
+(Not quoted in the OpenStax text I could reach; ingredient list and expiration date are also regulated, so match on "Nutrition facts" for this wording.)
+
+---
+
+**4. What branding strategy involves using a single brand name for multiple related products?**
+- Co-branding
+- Individual branding
+- labeling
+- Family branding
+
+**Answer: Family branding** — CONFIRMED CORRECT
+
+---
+
+**5. What is a brand?**
+- An identity
+- A logo
+- A product
+- A company
+
+**Answer: An identity** — CONFIRMED CORRECT
+
+
+---
+
+## Unit 5 — Self Quiz C (5/5 confirmed; repeat questions in new option order)
+
+Every question here repeats one from Self Quiz A or B with the options reordered.
+
+**1. The term used to describe the sum of all the interactions a customer has with a supplier ... is known as __________.**
+- Solution / Product / Service / Experience
+
+**Answer: Experience** — CONFIRMED CORRECT
+
+---
+
+**2. What is a tangible item that satisfies a consumer's wants or needs and can be offered to a market ...?**
+- Product / Experience / Service / Solution
+
+**Answer: Product** — CONFIRMED CORRECT
+
+---
+
+**3. At which stage of the product life cycle do sales typically start to increase, and competitors may enter the market ...?**
+- Maturity / Introduction / Decline / Growth
+
+**Answer: Growth** — CONFIRMED CORRECT
+
+---
+
+**4. What is a brand?**
+- A product / An identity / A logo / A company
+
+**Answer: An identity** — CONFIRMED CORRECT
+
+---
+
+**5. Which marketing strategy is commonly used during the introduction stage to create awareness and stimulate demand for a new product?**
+- Product development / Product differentiation / Market penetration / Market development
+
+**Answer: Market penetration** — CONFIRMED CORRECT
+
