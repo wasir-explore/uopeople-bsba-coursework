@@ -501,3 +501,57 @@ cause). Here the debt-crisis option is worded "had no impact", so it is false.
 **Answer: The World Assembly for Women aims to address the global issue of poverty among women and empower them to contribute positively to society.** — CONFIRMED CORRECT
 
 ---
+
+---
+
+## Unit 6 — Quiz (5/5 confirmed correct; globalization and culture)
+
+**1. Which of the following is NOT one of the principal ways globalization impacts global culture?**
+- Diffusion of beliefs and values concerning human rights and social mores
+- Proliferation of pop culture, predominantly American in origin
+- Development of a new culture among globally connected professionals and business
+- Preservation of only and exclusively traditional cultural values and practices
+
+**Answer: Preservation of only and exclusively traditional cultural values and practices** — CONFIRMED CORRECT
+
+---
+
+**2. How has globalization impacted education and attitudes towards multiculturalism?**
+- Globalization has led to a decrease in literacy levels but has positively impacted attitudes towards multiculturalism
+- Globalization has significantly increased literacy levels and average schooling years, and it has decreased prejudices and discrimination
+- Globalization has had a negative impact on education but has decreased prejudices and discrimination
+- Globalization has led to a decrease in literacy levels and schooling years, and it has increased prejudices and discrimination
+
+**Answer: Globalization has significantly increased literacy levels and average schooling years, and it has decreased prejudices and discrimination** — CONFIRMED CORRECT
+
+---
+
+**3. What is a growing concern related to the increase in international movements across borders on culture?**
+- Cultural identity preservation
+- Economic stagnation
+- Reduced wealth distribution
+- Environmental benefits
+
+**Answer: Cultural identity preservation** — CONFIRMED CORRECT
+
+---
+
+**4. What is one of the negative consequences of globalization on language?**
+- It preserves native languages
+- It promotes the loss of linguistic diversity
+- It increases linguistic diversity
+- It leads to the adoption of different modes of communication
+
+**Answer: It promotes the loss of linguistic diversity** — CONFIRMED CORRECT
+
+---
+
+**5. What is one possible advantages regarding education for both first and second generation immigrants?**
+- Lack of eagerness to learn and appreciation for differences
+- Access to interconnected teaching methods and opportunities to study abroad
+- Decrease in the availability of higher education opportunities globally
+- Limited exposure to multicultural environments.
+
+**Answer: Access to interconnected teaching methods and opportunities to study abroad** — CONFIRMED CORRECT
+
+---

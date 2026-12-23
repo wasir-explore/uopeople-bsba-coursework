@@ -32,7 +32,7 @@ Existing answer banks in this repo:
 - **BUS 1102-01:** `Term_02/BUS 1102-01 Basic Accounting - AY2027-T1/Exams/uopeople-verified-quiz-answers.md`
   (Unit 6 self-quiz logged, 5/5 confirmed.)
 - **POLS 1503-01:** `Term_03/POLS 1503-01 Globalization - AY2027-T2/Exams/uopeople-verified-quiz-answers.md`
-  (Units 1–3 quizzes logged, plus a second Unit 2 quiz and a 15-question mixed review quiz; Unit 4 and Unit 5 quizzes logged, 5/5 confirmed each.
+  (Units 1–3 quizzes logged, plus a second Unit 2 quiz and a 15-question mixed review quiz; Unit 4, Unit 5 and Unit 6 quizzes logged, 5/5 confirmed each.
   Two traps noted in Unit 2: Q2 and Q3
   keys differed from the posted online key and the standard textbook answer.)
 
