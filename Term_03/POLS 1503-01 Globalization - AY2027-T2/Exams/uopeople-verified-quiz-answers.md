@@ -555,3 +555,163 @@ cause). Here the debt-crisis option is worded "had no impact", so it is false.
 **Answer: Access to interconnected teaching methods and opportunities to study abroad** — CONFIRMED CORRECT
 
 ---
+
+---
+
+## Mixed quiz (Units 4–6 content: M-Pesa regulation, inequality, womenomics, globalization and culture) (14/15 on first answers; Q1 corrected)
+
+Unit label inferred: 15-question set sent after the Unit 6 quiz, covering Unit 4 (Brookings M-Pesa reading), Unit 5 (CFR inequality, womenomics) and Unit 6 (culture) material.
+
+**1. What is one of the main challenges highlighted in our readings regarding the regulatory environment and emerging innovative products like M-Pesa?**
+- Overregulation leading to stifling of innovative products
+- Insufficient technological infrastructure for regulatory compliance
+- Lack of understanding and cooperation between regulators
+- Limited involvement of regulators in financial innovations
+
+**Answer: Overregulation leading to stifling of innovative products** — CONFIRMED CORRECT (first answer "Lack of understanding and cooperation between regulators" scored wrong)
+
+**TRAP:** The Brookings reading (Ndung'u) says M-Pesa-type products cannot thrive if regulators do not understand the innovation, but this course's key is "Overregulation leading to stifling of innovative products" (the reading's opening question: are regulations likely to stifle innovation?).
+
+---
+
+**2. Which of the following statements best summarizes the regional patterns of economic inequality?**
+- South American countries have shown significant improvements in reducing inequality, surpassing both European countries and the USA.
+- Sub-Saharan African countries have consistently experienced rapid decreases in inequality
+- European countries have generally maintained low Gini coefficients, while sub-Saharan African and South American countries have struggled more with inequality
+- European countries have experienced rapid increases in inequality, surpassing those in sub-Saharan Africa and South America.
+
+**Answer: European countries have generally maintained low Gini coefficients, while sub-Saharan African and South American countries have struggled more with inequality** — CONFIRMED CORRECT
+
+---
+
+**3. What factor contributed to the weakening of the U.S. dollar?**
+- Decreased international trade due to protectionist policies
+- Imposition of restrictions on capital outflow by the U.S. government
+- The subprime mortgage crisis and its repercussions on the housing market
+- Advancements in transportation technologies leading to reduced demand for the dollar
+
+**Answer: The subprime mortgage crisis and its repercussions on the housing market** — CONFIRMED CORRECT
+
+---
+
+**4. How can globalization impact positively local cultures?**
+- Exacerbating dominant discourses and weakening local traditions
+- Provide opportunities for local cultures to display their tradition worldwide
+- Isolating local cultures
+- Strengthening only American culture
+
+**Answer: Provide opportunities for local cultures to display their tradition worldwide** — CONFIRMED CORRECT
+
+---
+
+**5. According to the 2009 Pew Study, what percentage of non-users stated lack of access as a reason for not using the internet?**
+- 33 percent
+- 09 percent
+- 16 percent
+- 07 percent
+
+**Answer: 16 percent** — CONFIRMED CORRECT
+
+Source: Pew "Home Broadband Adoption 2009" (16% of non-users "can't get access where they live"). 33% is the 2007 "not interested" share, a distractor.
+
+---
+
+**6. Which of the following best captures a concern regarding globalization's impact on cultural identity?**
+- Globalization primarily affect economic and environmental factors
+- It is possible for individuals to identify with multiple cultures simultaneously
+- People are more inclined to interact with diverse cultures due to various media
+- Adopting values from another culture may lead to a loss of one's native cultural identity
+
+**Answer: Adopting values from another culture may lead to a loss of one's native cultural identity** — CONFIRMED CORRECT
+
+---
+
+**7. What primarily hinders African regulators from embracing Digital Financial Services (DFS) and fostering a conducive environment for market innovations to flourish?**
+- Resistance from financial institutions
+- Fear of regulatory arbitrage and risks
+- Limited understanding of innovation processes
+- Lack of technological infrastructure
+
+**Answer: Fear of regulatory arbitrage and risks** — CONFIRMED CORRECT
+
+---
+
+**8. Which of the following legislative changes facilitated the initial development of the M-Pesa technological platform's money transfer capabilities in Kenya?**
+- Revision of the labor regulations
+- Amendment to the taxation laws
+- Implementation of stricter immigration policies
+- Recognition of electronic units of money in the communication law
+
+**Answer: Recognition of electronic units of money in the communication law** — CONFIRMED CORRECT
+
+---
+
+**9. What does intragroup marginalization refer to within a social context?**
+- The exclusion of individuals from different social groups.
+- The assimilation of individuals into dominant social norms
+- The promotion of diversity and inclusion within a community
+- The unequal treatment of individuals within the same social group
+
+**Answer: The unequal treatment of individuals within the same social group** — CONFIRMED CORRECT
+
+---
+
+**10. Which of the following is a demonstrated result of achieving a balance between regulation and innovation?**
+- Successful thriving of entrepreneurs and innovation with supportive regulatory policies
+- Increased macroeconomic instability caused by regulatory adaptation.
+- Decreased financial stability due to excessive regulations
+- Limited growth opportunities for entrepreneurs in a highly regulated environment
+
+**Answer: Successful thriving of entrepreneurs and innovation with supportive regulatory policies** — CONFIRMED CORRECT
+
+---
+
+**11. What is a potential positive consequence of removing barriers to entry for certain professions?**
+- Decreased competition and potential oversaturation in the job market
+- Greater financial burden on prospective workers due to training and licensing costs
+- Increased accessibility to jobs and potential economic improvement for individuals
+- Same standards of service and safety ensured only by licensed professionals
+
+**Answer: Increased accessibility to jobs and potential economic improvement for individuals** — CONFIRMED CORRECT
+
+---
+
+**12. Which of the following is identified as a consequence of discrimination against women workers in Japan, particularly due to the strong patriarchal culture?**
+- Maternity harassment
+- Implementation of gender-neutral workplace policies.
+- Increased opportunities for women to achieve high career positions.
+- Decreased government funding for womenomics policies.
+
+**Answer: Maternity harassment** — CONFIRMED CORRECT
+
+---
+
+**13. What is one positive impact of globalization on immigrants and culture?**
+- Increased cultural homogenization
+- Decreased open-mindedness
+- Enrichment of education and cultural identity
+- Decreased cultural opportunities
+
+**Answer: Enrichment of education and cultural identity** — CONFIRMED CORRECT
+
+---
+
+**14. Which of the following consequences is likely to result from rising inequality?**
+- Threats to economic growth, health outcomes, and democratic institutions
+- Enhanced economic growth and improved health outcomes
+- Increased stability in democratic institutions
+- Decreased economic growth but improved health outcomes
+
+**Answer: Threats to economic growth, health outcomes, and democratic institutions** — CONFIRMED CORRECT
+
+---
+
+**15. Which of the following statements is NOT correct?**
+- Globalization may impact negatively local cultures due to the dominance of Western culture industries
+- Economic interdependence may foster positive effects on culture as well
+- Globalization affects economic growth and cultural dominance
+- Economic relations have no impact at all on culture and art
+
+**Answer: Economic relations have no impact at all on culture and art** — CONFIRMED CORRECT
+
+---
