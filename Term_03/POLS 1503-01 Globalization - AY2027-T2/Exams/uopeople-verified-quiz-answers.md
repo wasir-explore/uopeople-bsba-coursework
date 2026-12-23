@@ -447,3 +447,57 @@ cause). Here the debt-crisis option is worded "had no impact", so it is false.
 
 **Answer: all of the above.** — CONFIRMED CORRECT
 (Consistent with Q4: the three non-barrier items are all valid, so "all of the above" is the key.)
+
+---
+
+## Unit 5 — Quiz (5/5 confirmed correct; womenomics / global development)
+
+**1. What is one of the key motivations for implementing womenomics?**
+- Maintaining the status quo of gender inequality in the workplace
+- Increasing the number of stay-at-home mothers
+- Eliminating women's access to leadership positions
+- Addressing challenges such as recession and stagnating economic growth
+
+**Answer: Addressing challenges such as recession and stagnating economic growth** — CONFIRMED CORRECT
+
+---
+
+**2. What is the primary difference between developed and developing countries?**
+- Developed countries focus primarily on economic growth, while developing countries prioritize social and political stability
+- Developed countries are stable in terms of social and political factors, while developing countries primarily focus on economic growth
+- Developed countries are exclusively referred to as "low- and middle-income countries," whereas developing countries are labeled as the "Global South."
+- Developed countries are characterized by high levels of economic growth, human health, and wellbeing, while developing countries struggle with these factors
+
+**Answer: Developed countries are characterized by high levels of economic growth, human health, and wellbeing, while developing countries struggle with these factors** — CONFIRMED CORRECT
+
+---
+
+**3. Which of the following statements accurately reflects the progress made in global development?**
+- Approximately 500 million people were lifted out of extreme poverty between 1990 to 2017
+- The number of people with access to safe drinking-water services decreased
+- Literacy rates worldwide decreased
+- The proportion of undernourished people in developing countries increased in the last years
+
+**Answer: Approximately 500 million people were lifted out of extreme poverty between 1990 to 2017** — CONFIRMED CORRECT
+
+---
+
+**4. How did Prime Minister Shinzo Abe's approach to womenomics differ from previous administrations?**
+- Abe's administration prioritized excluding women from the professional world.
+- Previous administrations placed women at the center of growth strategy, while Abe attempts to marginalize women's roles.
+- Previous administrations focused on creating gender equality, while Abe's focuses on women's contributions to Japan.
+- Abe's administration emphasized maintaining the traditional gender roles in society.
+
+**Answer: Previous administrations focused on creating gender equality, while Abe's focuses on women's contributions to Japan.** — CONFIRMED CORRECT
+
+---
+
+**5. Which of the following statements accurately reflects the purpose and nature of the World Assembly for Women (WAW!)?**
+- The World Assembly for Women primarily focuses on advancing the careers of women in the corporate sector.
+- The World Assembly for Women aims to address the global issue of poverty among women and empower them to contribute positively to society.
+- The World Assembly for Women is an annual event held exclusively for female political leaders.
+- The World Assembly for Women is a platform primarily dedicated to discussing issues related to women's health and reproductive rights
+
+**Answer: The World Assembly for Women aims to address the global issue of poverty among women and empower them to contribute positively to society.** — CONFIRMED CORRECT
+
+---
