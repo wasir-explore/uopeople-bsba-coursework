@@ -55,7 +55,7 @@ Dissemination needs the same care. Reports should present grouped results, never
 
 ## Promotion Mix and Integrated Communication
 
-My proposed campaign targets car owners and likely buyers in Dhaka with one message: "Know your real cost and range before you buy." It answers the charging, cost, and resale doubts from my interviews; an electric-vehicle executive has reported similar charging and resale concerns (Rabbi, 2026). Egbue and Long (2012) likewise note that people tend to resist technology they see as unproven, although their study of technology enthusiasts may not apply to typical Dhaka buyers. Table 1 sets out the mix. P5, who prefers a scooter, falls outside this target, while clearly labeled plug-in hybrids could offer cautious buyers like P3 a middle step.
+My proposed campaign targets car owners and likely buyers in Dhaka with one message: "Know your real cost and range before you buy." It answers the charging, cost, and resale doubts from my interviews; an executive at an electric two-wheeler brand has reported similar charging and resale concerns (Rabbi, 2026). Egbue and Long (2012) likewise note that people tend to resist technology they see as unproven, although their study of technology enthusiasts may not apply to typical Dhaka buyers. Table 1 sets out the mix. P5, who prefers a scooter, falls outside this target, while clearly labeled plug-in hybrids could offer cautious buyers like P3 a middle step.
 
 **Table 1**
 
@@ -80,7 +80,7 @@ Integrated marketing communications means sending one consistent message across 
 - **Act:** an adviser explains the same cost and range figures, and the charger offer supports the decision.
 - **Advocacy:** good after-sales service and owner events encourage recommendations.
 
-BYD has a base for this, including a 6,000-square-foot showroom in Tejgaon (The Business Standard, 2026). Proposed import tax cuts (Chakma, 2026) and larger bank loan limits for electric and hybrid cars (Rabbi, 2026) may also help, but advisers should confirm current terms before quoting them.
+BYD has a base for this, including a 6,000-square-foot showroom in Tejgaon (The Business Standard, 2026). Import tax cuts proposed in June 2026 (Chakma, 2026) and larger bank loan limits for electric and hybrid cars (Rabbi, 2026) may also help, but advisers should confirm current terms before quoting them.
 
 The communication process shows where the campaign can fail. BYD is the sender, turns its promise into words and images (encoding), and sends the message through chosen media. Buyers receive and interpret it (decoding), while competing ads and rumors about batteries create noise (Albrecht et al., 2023). Test-drive bookings, showroom questions, and survey responses provide feedback.
 
