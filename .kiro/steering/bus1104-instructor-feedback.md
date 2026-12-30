@@ -142,3 +142,13 @@ rules" so it is handled in the first draft.
 - **Sources:** Shapiro et al. (2023, Ch. 17-18), Moreno (2002), Dominguez & Tesar (2005, NBER
   manuscript), two CRS reports, World Bank WDI.
 - **When the grade arrives:** record the score, the praise, and any requested improvement here.
+
+### Unit 7 Assignment - Exchange rates and Volkswagen, Eurozone 2008-12 (grade pending)
+
+- **Submitted:** title-page date Dec 30, 2026 (portal due date Dec 31, 2026 minus one day).
+- **Case chosen:** Volkswagen as the multinational, comparing euro members (Germany, Spain) with
+  floating-currency countries (Czech Republic, Poland), plus a short section on 2025-26.
+- **Sources:** assigned Rajković et al. (2020) and Ortega, Osbat & Rubene (2020); Greenlaw et al.
+  (2022, Ch. 23, 24, 29); Shapiro et al. (2023, Ch. 15, 17, 18); VW annual reports 2010 and 2025;
+  ECB and World Bank data. Lane (2012) and McCauley & McGuire (2009) were read as abstracts only.
+- **When the grade arrives:** record the score, the praise, and any requested improvement here.
